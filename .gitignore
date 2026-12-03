@@ -1,0 +1,26 @@
+
+# Node.js
+node_modules/
+dist/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+config.py
+
+# Local databases and backups
+*.sql
+*.sqlite
+*.db
+
+# Operating system
+.DS_Store
+Thumbs.db

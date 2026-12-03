@@ -1,0 +1,3 @@
+# Install only if these are not already present in the backend virtual environment.
+requests>=2.31
+mysql-connector-python>=8.3

@@ -1,0 +1,1 @@
+export default {darkMode:'class',content:['./index.html','./src/**/*.{js,jsx}'],theme:{extend:{colors:{ink:'#172033',muted:'#7b8798',canvas:'#f7f8fb',line:'#e9edf3',blue:'#8bb9f5',blueDeep:'#477fc8'},boxShadow:{soft:'0 8px 30px rgba(28,43,68,.045)'}}},plugins:[]}
